@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Calorie Calculator Online | Daily Calorie Needs & BMR Calculator</title>
+    <meta
+      name="description"
+      content="Calculate your daily calorie needs with our free calorie calculator. Get BMR, TDEE, and personalized calorie goals for weight loss, maintenance, or gain."
+    />
+    <meta
+      name="keywords"
+      content="calorie calculator, daily calorie needs, BMR calculator, TDEE calculator, weight loss calories, calorie counter, macronutrient calculator"
+    />
+    <meta property="og:title" content="Free Calorie Calculator Online" />
+    <meta
+      property="og:description"
+      content="Calculate your daily calorie needs with BMR, TDEE, and personalized calorie goals for weight management."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.com" />
+    <meta property="og:image" content="https://example.com/og-image.png" />
+    <link rel="canonical" href="https://example.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans">
+    <!-- Sticky header for branding and future navigation -->
+    <header class="sticky top-0 z-40 bg-white/90 backdrop-blur shadow-sm">
+      <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
+        <a href="#" class="flex items-center gap-2 text-lg font-semibold text-slate-900">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-indigo-500 text-white">HG</span>
+          <span>Health Gauge</span>
+        </a>
+        <nav class="flex items-center gap-6 text-sm text-slate-600">
+          <a href="#calculator" class="hover:text-indigo-600 transition">BMI Calculator</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1" id="calculator">
+      <section class="max-w-6xl mx-auto px-4 py-10 lg:py-16">
+        <div class="flex flex-col lg:flex-row gap-10">
+          <!-- Left Sidebar -->
+          <aside class="block w-full lg:w-80 lg:flex-shrink-0">
+            <div class="sticky top-24 h-full">
+              <div class="rounded-3xl border border-dashed border-slate-300 bg-white px-4 py-8 lg:px-6 lg:py-20 text-center text-sm text-slate-400 h-full min-h-[200px] lg:min-h-[600px] flex flex-col justify-center">
+                <p class="font-semibold text-slate-500">Left Rail Ad Slot</p>
+                <p class="mt-2">Mobile: 320x100 | Desktop: 300x600</p>
+              </div>
+            </div>
+          </aside>
+
+          <!-- Main Content -->
+          <div class="flex-1 space-y-8">
+            <article class="rounded-3xl bg-white shadow-xl shadow-slate-200/60 border border-slate-100 p-8 md:p-10">
+              <header class="space-y-3 text-center md:text-left">
+                <p class="text-sm uppercase tracking-wide text-indigo-500 font-medium">Free Calorie Calculator</p>
+                <h1 class="text-3xl md:text-4xl font-semibold text-slate-900">Calculate your daily calorie needs</h1>
+                <p class="text-base text-slate-600">
+                  Get your BMR, TDEE, and personalized calorie goals for weight loss, maintenance, or gain with macronutrient breakdown.
+                </p>
+              </header>
+
+              <form id="calorie-form" class="mt-8 space-y-6" novalidate>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="space-y-2">
+                    <label for="age" class="block text-sm font-semibold text-slate-700">Age (years)</label>
+                    <input
+                      type="number"
+                      id="age"
+                      name="age"
+                      required
+                      inputmode="numeric"
+                      min="13"
+                      max="120"
+                      placeholder="e.g. 25"
+                      class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-lg text-slate-900 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-200"
+                    />
+                    <p class="text-xs text-slate-500">Range: 13 – 120 years</p>
+                  </div>
+
+                  <div class="space-y-2">
+                    <label for="sex" class="block text-sm font-semibold text-slate-700">Sex</label>
+                    <select
+                      id="sex"
+                      name="sex"
+                      required
+                      class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-lg text-slate-900 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-200"
+                    >
+                      <option value="">Select sex</option>
+                      <option value="male">Male</option>
+                      <option value="female">Female</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <div class="space-y-2">
+                    <label for="height" class="block text-sm font-semibold text-slate-700">Height (cm)</label>
+                    <input
+                      type="number"
+                      id="height"
+                      name="height"
+                      required
+                      inputmode="decimal"
+                      min="100"
+                      max="250"
+                      placeholder="e.g. 170"
+                      class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-lg text-slate-900 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-200"
+                    />
+                    <p class="text-xs text-slate-500">Range: 100 – 250 cm</p>
+                  </div>
+
+                  <div class="space-y-2">
+                    <label for="weight" class="block text-sm font-semibold text-slate-700">Weight (kg)</label>
+                    <input
+                      type="number"
+                      id="weight"
+                      name="weight"
+                      required
+                      inputmode="decimal"
+                      min="30"
+                      max="250"
+                      placeholder="e.g. 65"
+                      class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-lg text-slate-900 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-200"
+                    />
+                    <p class="text-xs text-slate-500">Range: 30 – 250 kg</p>
+                  </div>
+                </div>
+
+                <div class="space-y-2">
+                  <label for="activity" class="block text-sm font-semibold text-slate-700">Activity Level</label>
+                  <select
+                    id="activity"
+                    name="activity"
+                    required
+                    class="w-full rounded-2xl border border-slate-200 bg-slate-50 px-4 py-3 text-lg text-slate-900 focus:border-indigo-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-indigo-200"
+                  >
+                    <option value="">Select activity level</option>
+                    <option value="1.2">Sedentary (little or no exercise)</option>
+                    <option value="1.375">Lightly active (1-3 days/week)</option>
+                    <option value="1.55">Moderately active (3-5 days/week)</option>
+                    <option value="1.725">Very active (6-7 days/week)</option>
+                    <option value="1.9">Super active (athlete, twice daily)</option>
+                  </select>
+                  <p class="text-xs text-slate-500">Choose your typical weekly exercise routine</p>
+                </div>
+
+                <button type="submit" class="w-full rounded-full bg-indigo-600 px-6 py-3 text-lg font-semibold text-white shadow-lg shadow-indigo-500/30 transition hover:bg-indigo-700 focus:outline-none focus:ring-4 focus:ring-indigo-200">
+                  Calculate Daily Calories
+                </button>
+
+                <p id="form-error" class="hidden rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-600"></p>
+              </form>
+
+              <section class="mt-10 space-y-6" aria-live="polite">
+                <div id="result-card" class="hidden rounded-3xl border border-slate-100 bg-slate-100/70 px-6 py-6">
+                  <p class="text-sm font-semibold uppercase tracking-wide text-slate-500">Your Daily Calorie Needs</p>
+                  
+                  <!-- BMR Display -->
+                  <div class="mt-4 p-4 rounded-2xl bg-indigo-50 border border-indigo-100">
+                    <p class="text-sm font-medium text-indigo-700">Basal Metabolic Rate (BMR)</p>
+                    <p id="bmr-value" class="text-2xl font-bold text-indigo-900">1,650 kcal/day</p>
+                    <p class="text-xs text-indigo-600 mt-1">Calories burned at rest</p>
+                  </div>
+
+                  <!-- TDEE Display -->
+                  <div class="mt-4 p-4 rounded-2xl bg-emerald-50 border border-emerald-100">
+                    <p class="text-sm font-medium text-emerald-700">Total Daily Energy Expenditure (TDEE)</p>
+                    <p id="tdee-value" class="text-2xl font-bold text-emerald-900">2,200 kcal/day</p>
+                    <p class="text-xs text-emerald-600 mt-1">Calories to maintain current weight</p>
+                  </div>
+
+                  <!-- Calorie Goals -->
+                  <div class="mt-4 space-y-3">
+                    <h3 class="text-lg font-semibold text-slate-900">Calorie Goals</h3>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+                      <div class="p-3 rounded-xl bg-amber-50 border border-amber-100">
+                        <p class="text-xs font-medium text-amber-700">Weight Loss (Mild)</p>
+                        <p id="weight-loss-mild" class="text-lg font-bold text-amber-900">1,950 kcal/day</p>
+                        <p class="text-xs text-amber-600">-250 kcal deficit</p>
+                      </div>
+                      
+                      <div class="p-3 rounded-xl bg-rose-50 border border-rose-100">
+                        <p class="text-xs font-medium text-rose-700">Weight Loss (Aggressive)</p>
+                        <p id="weight-loss-aggressive" class="text-lg font-bold text-rose-900">1,700 kcal/day</p>
+                        <p class="text-xs text-rose-600">-500 kcal deficit</p>
+                      </div>
+                      
+                      <div class="p-3 rounded-xl bg-blue-50 border border-blue-100">
+                        <p class="text-xs font-medium text-blue-700">Weight Gain</p>
+                        <p id="weight-gain" class="text-lg font-bold text-blue-900">2,450-2,700 kcal/day</p>
+                        <p class="text-xs text-blue-600">+250-500 kcal surplus</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Macronutrient Breakdown -->
+                  <div id="macro-breakdown" class="mt-6 p-4 rounded-2xl bg-slate-50 border border-slate-200">
+                    <h3 class="text-lg font-semibold text-slate-900 mb-3">Macronutrient Breakdown (40/30/30)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                      <div class="text-center">
+                        <p class="text-sm font-medium text-slate-600">Protein</p>
+                        <p id="protein-grams" class="text-xl font-bold text-slate-900">120g</p>
+                        <p class="text-xs text-slate-500">480 kcal</p>
+                      </div>
+                      <div class="text-center">
+                        <p class="text-sm font-medium text-slate-600">Carbohydrates</p>
+                        <p id="carbs-grams" class="text-xl font-bold text-slate-900">200g</p>
+                        <p class="text-xs text-slate-500">800 kcal</p>
+                      </div>
+                      <div class="text-center">
+                        <p class="text-sm font-medium text-slate-600">Fats</p>
+                        <p id="fats-grams" class="text-xl font-bold text-slate-900">60g</p>
+                        <p class="text-xs text-slate-500">540 kcal</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="space-y-4">
+                  <p class="text-sm leading-relaxed text-slate-600">
+                    This calculator uses the Mifflin-St Jeor equation to estimate your Basal Metabolic Rate (BMR) and Total Daily Energy Expenditure (TDEE). BMR represents calories burned at rest, while TDEE includes your activity level. Always consult a healthcare professional for personalized nutrition advice.
+                  </p>
+                  
+                  <div class="flex flex-wrap gap-3">
+                    <button id="save-results" class="inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-5 py-3 text-sm font-semibold text-indigo-600 transition hover:bg-indigo-100">
+                      💾 Save Results
+                    </button>
+                    <button id="share-results" class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-slate-50 px-5 py-3 text-sm font-semibold text-slate-600 transition hover:bg-slate-100">
+                      📤 Share Results
+                    </button>
+                  </div>
+                </div>
+              </section>
+            </article>
+          </div>
+
+          <!-- Right Sidebar -->
+          <aside class="block w-full lg:w-80 lg:flex-shrink-0">
+            <div class="sticky top-24 h-full">
+              <div class="rounded-3xl border border-dashed border-slate-300 bg-white px-4 py-8 lg:px-6 lg:py-20 text-center text-sm text-slate-400 h-full min-h-[200px] lg:min-h-[600px] flex flex-col justify-center">
+                <p class="font-semibold text-slate-500">Right Rail Ad Slot</p>
+                <p class="mt-2">Mobile: 320x100 | Desktop: 300x600</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <!-- Sticky footer with quick links -->
+    <footer id="footer" class="sticky bottom-0 bg-white/90 backdrop-blur shadow-inner">
+      <div class="max-w-6xl mx-auto flex flex-col gap-2 px-4 py-4 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+        <p>&copy; <span id="year"></span> Health Gauge. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-4">
+          <a href="privacy.html" class="hover:text-indigo-600 transition">Privacy</a>
+          <a href="terms.html" class="hover:text-indigo-600 transition">Terms</a>
+          <a href="mailto:hello@healthgauge.com" class="hover:text-indigo-600 transition">hello@healthgauge.com</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
